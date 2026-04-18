@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Image Alt Text Optimizer Pro | Smart SEO Tool</title>
+    <meta name="description" content="Smart alt text generator with natural language processing. Creates meaningful, descriptive alt text from filenames with SEO analysis.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="card">
+        <div class="header-badge">
+            <span class="badge-pro">PRO</span>
+        </div>
+        <h1>
+            <span>🖼️✨</span> 
+            Smart Alt Text Optimizer
+        </h1>
+        <div class="subhead">
+            Upload image → AI-like smart alt text generation → Real SEO analysis
+        </div>
+
+        <!-- upload zone -->
+        <div class="upload-zone" id="uploadZone">
+            <div class="upload-icon">📤🖼️</div>
+            <div class="upload-text">Click or drag & drop an image</div>
+            <div class="upload-hint">JPG, PNG, GIF, WEBP (max 10MB)</div>
+            <input type="file" id="imageUpload" class="file-input-hidden" accept="image/jpeg,image/png,image/gif,image/webp">
+            <button class="btn btn-outline" id="selectFileBtn" style="margin-top: 16px;">Choose image</button>
+        </div>
+
+        <!-- preview section -->
+        <div id="previewContainer" class="preview-area">
+            <img id="previewImage" class="preview-img" alt="image preview">
+            <div id="fileNameDisplay" class="file-name-tag"></div>
+        </div>
+
+        <!-- dynamic results -->
+        <div id="resultSection" style="display: none;">
+            <div class="result-panel">
+                <div class="section-title">
+                    <span>🤖</span> Smart Generated Alt Text
+                </div>
+                <div id="altTextDisplay" class="alt-text-box">
+                    <!-- dynamic alt text will appear -->
+                </div>
+
+                <div class="section-title">
+                    <span>📊</span> SEO Analysis Report
+                </div>
+                <div id="seoAnalysis" class="seo-feedback">
+                    <!-- dynamic analysis -->
+                </div>
+                
+                <div class="btn-group">
+                    <button id="copyAltBtn" class="btn btn-outline">📋 Copy alt text</button>
+                    <button id="regenerateBtn" class="btn btn-primary">🔄 Regenerate Alt Text</button>
+                    <button id="resetBtn" class="btn btn-outline">🗑️ Clear all</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="tips-card">
+            <div class="tips-title">💡 Pro Tips for Great Alt Text:</div>
+            <div class="tips-list">
+                <span>✓ Be descriptive (5-15 words)</span>
+                <span>✓ Include keywords naturally</span>
+                <span>✓ Avoid "image of" or "picture of"</span>
+                <span>✓ Keep under 125 characters</span>
+            </div>
+        </div>
+        
+        <footer>
+            ⚡ Smart keyword mapping • Natural sentence generation • No API • SEO optimized
+        </footer>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
